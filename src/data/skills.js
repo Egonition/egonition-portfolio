@@ -46,6 +46,9 @@ export const skillCategories = [
       'Vite',
       'XAMPP',
       'npm',
+      'GitHub Actions',
+      'Continuous Integration',
+      'Automated Testing',
     ],
   },
   {
@@ -71,4 +74,18 @@ export const skillCategories = [
       'AI Ethics & Data Protection',
     ],
   },
+  {
+    id: 'programming',
+    title: 'Software Development',
+    icon: 'code',
+    skills: [
+      'Python',
+      'Object-Oriented Programming',
+      'Tkinter',
+      'Pygame',
+      'Event-Driven Programming',
+      'Multithreading',
+      'Exception Handling',
+    ],
+},
 ]
