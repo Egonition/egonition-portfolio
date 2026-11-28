@@ -1,18 +1,28 @@
+
 <script setup>
+import AppNavigation from './components/AppNavigation.vue'
+import HeroSection from './components/HeroSection.vue'
+import AboutSection from './components/AboutSection.vue'
+import SkillsSection from './components/SkillsSection.vue'
+import PortfolioSection from './components/PortfolioSection.vue'
+import ContactSection from './components/ContactSection.vue'
+import AppFooter from './components/AppFooter.vue'
 </script>
 
 <template>
-  <main class="container">
-    <section class="intro">
-      <p class="eyebrow">Hello, I'm</p>
+  <a href="#main-content" class="skip-link">
+    Skip to content
+  </a>
 
-      <h1>Brandon Rehme</h1>
+  <AppNavigation />
 
-      <h2>Web & Software Developer</h2>
-
-      <p class="description">
-        Building practical solutions through technology.
-      </p>
-    </section>
+  <main id="main-content">
+    <HeroSection />
+    <AboutSection />
+    <SkillsSection />
+    <PortfolioSection />
+    <ContactSection />
   </main>
+
+  <AppFooter />
 </template>
