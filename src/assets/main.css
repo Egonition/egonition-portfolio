@@ -210,3 +210,35 @@ section[id],
   }
 }
 
+/* =========================
+   Shared Section Headings
+   ========================= */
+
+.section-heading {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  margin-bottom: 12px;
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-divider {
+  width: 48px;
+  height: 3px;
+  margin: 20px auto 0;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .section-heading {
+    margin-bottom: 32px;
+  }
+}
+
