@@ -1,0 +1,19 @@
+# Automatically normalize text files
+* text=auto
+
+# Documents
+*.pdf binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+
+# Fonts
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
