@@ -9,6 +9,7 @@ const navigationLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Capstone', href: '#capstone' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Resume', href: '#resume' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -86,7 +87,7 @@ function closeMenu() {
 .navigation-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   list-style: none;
 }
 
@@ -121,7 +122,7 @@ function closeMenu() {
   border-radius: 2px;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 899px) {
   .menu-toggle {
     display: flex;
   }

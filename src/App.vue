@@ -5,6 +5,7 @@ import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import SkillsSection from './components/SkillsSection.vue'
 import PortfolioSection from './components/PortfolioSection.vue'
+import ResumeSection from './components/ResumeSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import AppFooter from './components/AppFooter.vue'
 </script>
@@ -21,6 +22,7 @@ import AppFooter from './components/AppFooter.vue'
     <AboutSection />
     <SkillsSection />
     <PortfolioSection />
+    <ResumeSection />
     <ContactSection />
   </main>
 
