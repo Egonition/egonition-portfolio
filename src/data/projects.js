@@ -39,7 +39,6 @@ export const featuredProject = {
   documentationUrl: null,
 }
 
-
 export const academicProjects = [
   {
     id: 'python-slot-machine',
@@ -48,19 +47,19 @@ export const academicProjects = [
     year: '2025',
 
     description:
-        'An interactive desktop game developed using Python and Tkinter. The application features animated reels, virtual credit management, sound effects, and encrypted game-state persistence. Originally developed in 2025 and refactored in 2026 to improve reliability and maintainability.',
+      'An interactive desktop game developed using Python and Tkinter. The application features animated reels, virtual credit management, sound effects, and encrypted game-state persistence. Originally developed in 2025 and refactored in 2026 to improve reliability and maintainability.',
 
     learningOutcome:
-        'Developed practical experience with object-oriented programming, graphical user interfaces, event-driven programming, data encryption, software maintenance, automated unit testing, and continuous integration.',
+      'Developed practical experience with object-oriented programming, graphical user interfaces, event-driven programming, data encryption, software maintenance, automated unit testing, and continuous integration.',
 
     technologies: [
-        'Python',
-        'Tkinter',
-        'Pygame',
-        'Cryptography',
-        'OOP',
-        'unittest',
-        'GitHub Actions',
+      'Python',
+      'Tkinter',
+      'Pygame',
+      'Cryptography',
+      'OOP',
+      'unittest',
+      'GitHub Actions',
     ],
 
     image: '/images/projects/python-slot-machine.png',
@@ -69,6 +68,37 @@ export const academicProjects = [
     artifactUrl: null,
     liveUrl: null,
     repositoryUrl: 'https://github.com/Egonition/python-slot-machine',
-    },
-]
+  },
+  {
+    id: 'duly-noted',
+    title: 'Duly Noted',
+    category: 'Full-Stack Application Development',
+    year: '2025',
 
+    description:
+      'A responsive note-taking application featuring Markdown previews, note archiving, content sharing, persistent storage, and light and dark mode support. Originally developed in 2025 and modernized in 2026 with improved architecture, a redesigned interface, and 217 passing automated tests.',
+
+    learningOutcome:
+      'Developed practical experience with full-stack application development, GraphQL APIs, TypeScript, component-based architecture, state management, data validation, software refactoring, automated testing, and continuous integration.',
+
+    technologies: [
+      'React',
+      'TypeScript',
+      'Ionic',
+      'Node.js',
+      'GraphQL',
+      'Apollo',
+      'Vitest',
+      'Cypress',
+      'Storybook',
+      'GitHub Actions',
+    ],
+
+    image: '/images/projects/duly-noted.png',
+    imageAlt: 'Duly Noted application displaying active notes in light mode',
+
+    artifactUrl: null,
+    liveUrl: null,
+    repositoryUrl: 'https://github.com/Egonition/duly-noted',
+  },
+]
