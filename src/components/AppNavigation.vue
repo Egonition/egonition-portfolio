@@ -7,7 +7,8 @@ const navigationLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Portfolio', href: '#portfolio' },
+  { label: 'Capstone', href: '#capstone' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -85,7 +86,7 @@ function closeMenu() {
 .navigation-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 24px;
   list-style: none;
 }
 

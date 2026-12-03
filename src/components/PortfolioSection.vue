@@ -27,15 +27,16 @@ import {
       </div>
 
       <!-- Featured Capstone Project -->
-      <FeaturedProject :project="featuredProject" />
+      <FeaturedProject id="capstone" :project="featuredProject" />
 
       <!-- Academic Artifacts -->
       <div
         v-if="academicProjects.length"
+        id="projects"
         class="academic-projects"
       >
         <div class="academic-heading">
-          <h3>Academic Artifacts</h3>
+          <h3>Academic Projects</h3>
 
           <p>
             Selected projects completed throughout my
@@ -57,6 +58,11 @@ import {
 </template>
 
 <style scoped>
+#capstone,
+#projects {
+  scroll-margin-top: 96px;
+}
+
 .portfolio-description {
   margin-top: 24px;
 }
