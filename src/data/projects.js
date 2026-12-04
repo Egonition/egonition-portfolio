@@ -35,8 +35,8 @@ export const featuredProject = {
   ],
 
   liveUrl: 'https://maintenance.egonition.com',
-  repositoryUrl: null,
-  documentationUrl: null,
+  repositoryUrl: 'https://github.com/Egonition/home-maintenance-tracker',
+  documentationUrl: 'https://github.com/Egonition/home-maintenance-tracker/tree/master/docs',
 }
 
 export const academicProjects = [
