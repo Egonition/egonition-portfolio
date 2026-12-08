@@ -8,6 +8,8 @@ export const skillCategories = [
       'CSS',
       'JavaScript',
       'Vue.js',
+      'React',
+      'TypeScript',
       'Responsive Design',
     ],
   },
@@ -18,6 +20,8 @@ export const skillCategories = [
     skills: [
       'PHP',
       'REST APIs',
+      'Node.js',
+      'GraphQL',
       'User Authentication',
       'Session Management',
       'Server-Side Validation',
@@ -49,6 +53,9 @@ export const skillCategories = [
       'GitHub Actions',
       'Continuous Integration',
       'Automated Testing',
+      'Vitest',
+      'Cypress',
+      'unittest',
     ],
   },
   {
@@ -61,6 +68,7 @@ export const skillCategories = [
       'Web Hosting',
       'cPanel',
       'Application Deployment',
+      'WordPress (Foundational)',
     ],
   },
   {

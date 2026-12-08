@@ -11,10 +11,9 @@
         <h2>Web &amp; Software Developer</h2>
 
         <p class="hero-description">
-          I enjoy building practical applications, solving
-          technical problems, and exploring new technologies.
-          I'm passionate about creating solutions that make
-          everyday processes more efficient.
+          I enjoy developing full-stack applications, solving technical
+          problems, and learning new technologies. My goal is to build
+          reliable, user-friendly applications that solve real-world problems.
         </p>
 
         <div class="hero-actions">

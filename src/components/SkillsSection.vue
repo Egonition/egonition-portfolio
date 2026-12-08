@@ -1,6 +1,12 @@
 <script setup>
 import SkillCard from './SkillCard.vue'
 import { skillCategories } from '../data/skills'
+const professionalSkills = [
+  { title: 'Problem-Solving', description: 'Identifying technical issues and working through solutions in my projects and workplace.' },
+  { title: 'Communication', description: 'Helping coworkers with technical issues and gathering feedback from application users.' },
+  { title: 'Attention to Detail', description: 'Testing and debugging applications to improve reliability.' },
+  { title: 'Independent Learning', description: 'Researching and learning new technologies as needed throughout development.' },
+]
 </script>
 
 <template>
@@ -29,11 +35,24 @@ import { skillCategories } from '../data/skills'
           :category="category"
         />
       </div>
+      <div class="professional-skills">
+        <h2 class="section-title">Professional Skills</h2>
+        <div class="skills-grid">
+          <article v-for="skill in professionalSkills" :key="skill.title" class="professional-card">
+            <h3>{{ skill.title }}</h3>
+            <p>{{ skill.description }}</p>
+          </article>
+        </div>
+      </div>
     </div>
   </section>
 </template>
 
 <style scoped>
+.professional-skills { margin-top: 48px; }
+.professional-skills h2 { margin-bottom: 24px; }
+.professional-card { padding: 28px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; }
+.professional-card p { margin-top: 12px; color: var(--color-text-muted); line-height: 1.7; }
 .skills-description {
   margin-top: 24px;
 }

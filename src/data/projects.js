@@ -34,6 +34,8 @@ export const featuredProject = {
     'Production deployment using cPanel',
   ],
 
+  professionalSkills: 'I independently learned how to implement recurring schedules and worked through challenges with reminders. Gathering feedback from users helped me identify improvements and potential new features.',
+
   liveUrl: 'https://maintenance.egonition.com',
   repositoryUrl: 'https://github.com/Egonition/home-maintenance-tracker',
   documentationUrl: 'https://github.com/Egonition/home-maintenance-tracker/tree/master/docs',
@@ -44,7 +46,7 @@ export const academicProjects = [
     id: 'python-slot-machine',
     title: 'Python Slot Machine',
     category: 'Desktop Application Development',
-    year: '2025',
+    year: '2025–2026',
 
     description:
       'An interactive desktop game developed using Python and Tkinter. The application features animated reels, virtual credit management, sound effects, and encrypted game-state persistence. Originally developed in 2025 and refactored in 2026 to improve reliability and maintainability.',
@@ -62,6 +64,8 @@ export const academicProjects = [
       'GitHub Actions',
     ],
 
+    professionalSkills: 'I used problem-solving to implement animated reels and encrypted data storage, and paid close attention to application reliability through automated unit testing.',
+
     image: '/images/projects/python-slot-machine.png',
     imageAlt: 'Python Slot Machine desktop application',
 
@@ -73,7 +77,7 @@ export const academicProjects = [
     id: 'duly-noted',
     title: 'Duly Noted',
     category: 'Full-Stack Application Development',
-    year: '2025',
+    year: '2025–2026',
 
     description:
       'A responsive note-taking application featuring Markdown previews, note archiving, content sharing, persistent storage, and light and dark mode support. Originally developed in 2025 and modernized in 2026 with improved architecture, a redesigned interface, and 217 passing automated tests.',
@@ -93,6 +97,8 @@ export const academicProjects = [
       'Storybook',
       'GitHub Actions',
     ],
+
+    professionalSkills: 'I worked through issues with application structure and data storage, using automated testing to check changes carefully. The modernized application has 217 passing automated tests.',
 
     image: '/images/projects/duly-noted.png',
     imageAlt: 'Duly Noted application displaying active notes in light mode',

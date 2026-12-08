@@ -43,10 +43,10 @@ const interests = [
           <p>
             Outside of my coursework, I enjoy troubleshooting
             technical issues and helping others with technology.
-            My experience resolving workplace technology
-            problems has strengthened my problem-solving
-            skills and encouraged me to continue learning
-            beyond the classroom.
+            Helping coworkers and management troubleshoot POS issues has strengthened
+            my communication and problem-solving skills. My previous work in
+            production and environmental services also taught me the importance
+            of attention to detail and following established procedures.
           </p>
 
           <h3>My Career Goals</h3>
@@ -85,14 +85,30 @@ const interests = [
               <h3>Education</h3>
             </div>
 
-            <h4>Lakeshore College</h4>
+            <h4>Lakeshore College — Cleveland, WI</h4>
 
-            <p>Associate Degree</p>
-            <p>Web and Software Development</p>
+            <div class="education-credentials">
+              <div class="education-credential">
+                <p>Associate Degree in Applied Science – Information Technology Web and Software Developer</p>
+                <p class="education-date">Expected December 2026</p>
+              </div>
+              <div class="education-credential">
+                <p>Information Technology Web Development Specialist – Technical Diploma</p>
+                <p class="education-date">Completed May 2026</p>
+              </div>
+            </div>
 
-            <p class="education-date">
-              Expected graduation: December 2026
-            </p>
+            <div class="education-honors">
+              <h4>Honors &amp; Awards</h4>
+              <div class="education-award">
+                <p class="award-title">Presidential Honors (4.0 GPA)</p>
+                <p>Spring 2026, Fall 2025, Spring 2025, Spring 2024</p>
+              </div>
+              <div class="education-award">
+                <p class="award-title">Dean's List</p>
+                <p>Fall 2024</p>
+              </div>
+            </div>
           </article>
 
           <article class="about-card">
@@ -217,10 +233,33 @@ const interests = [
 }
 
 .about-card .education-date {
-  margin-top: 16px;
+  margin-top: 4px;
   color: var(--color-accent);
   font-size: 0.9rem;
   font-weight: 500;
+}
+
+/* Education Credentials and Honors */
+
+.education-credentials {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.education-honors {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.education-award + .education-award {
+  margin-top: 12px;
+}
+
+.about-card .award-title {
+  color: var(--color-text);
+  font-weight: 600;
 }
 
 /* Professional Interests */

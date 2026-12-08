@@ -39,6 +39,11 @@ defineProps({
         <p>{{ project.learningOutcome }}</p>
       </div>
 
+      <div v-if="project.professionalSkills" class="learning-outcome">
+        <h4>Professional Skills Demonstrated</h4>
+        <p>{{ project.professionalSkills }}</p>
+      </div>
+
       <ul class="technology-list">
         <li
           v-for="technology in project.technologies"
